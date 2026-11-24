@@ -878,6 +878,7 @@
                                         <div class="S-LIST-row S-LIST-row_2">
                                             <img class="I-LIST-logo I-LIST-logo_1" src="{{ asset('images/partners/optimized/red_square.webp') }}" alt="Красная Площадь Говорит" title="Красная Площадь Говорит"  draggable="false"/>
                                             <img class="I-LIST-logo I-LIST-logo_2" src="{{ asset('images/partners/optimized/kaleidoscope.webp') }}" alt="Калейдоскоп ТВ" title="Калейдоскоп ТВ"  draggable="false"/>
+                                            <img class="I-LIST-logo I-LIST-logo_3" src="{{ asset('images/partners/optimized/architect.webp') }}" alt="Агенство Архитектор" title="Агенство Архитектор"  draggable="false"/>
                                         </div>
                                     </div>
                                 </div>
@@ -1892,6 +1893,7 @@
                                 <img class="I-LIST-logo I-LIST-logo_3" src="{{ asset('images/partners/optimized/your_business.webp') }}" alt="Свое Дело" title="Свое Дело"  draggable="false"/>
                                 <img class="I-LIST-logo I-LIST-logo_4" src="{{ asset('images/partners/optimized/red_square.webp') }}" alt="Красная Площадь Говорит" title="Красная Площадь Говорит"  draggable="false"/>
                                 <img class="I-LIST-logo I-LIST-logo_5" src="{{ asset('images/partners/optimized/kaleidoscope.webp') }}" alt="Калейдоскоп ТВ" title="Калейдоскоп ТВ"  draggable="false"/>
+                                <img class="I-LIST-logo I-LIST-logo_6" src="{{ asset('images/partners/optimized/architect.webp') }}" alt="Агенство Архитектор" title="Агенство Архитектор"  draggable="false"/>
                             </div>
                         </div>
                     </div>
