@@ -6,7 +6,7 @@
 <body>
     <h2>Заявка организации №{{ $applicationId }}</h2>
     <p><strong>Название организации:</strong> {{ $organizationName ?? 'Не указано' }}</p>
-    <p><strong>ИНН:</strong> {{ $organizationTin ?? 'Не указан' }}</p>
+    <p><strong>ИНН / УНП:</strong> {{ $organizationTin ?? 'Не указан' }}</p>
     <p><strong>Представитель:</strong> {{ $organizationRepresentative ?? 'Не указан' }}</p>
     <p><strong>Почта:</strong> {{ $email ?? 'Не указана' }}</p>
     <p><strong>Телефон:</strong> {{ $phone ?? 'Не указан' }}</p>

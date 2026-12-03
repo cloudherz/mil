@@ -100,7 +100,7 @@
                                     text="Введите название организации<br>на кириллице или латинице"
                                 />
                                 <div class="S-NAME_ENTITY-tin_title S-CONTENT-title">
-                                    <label class="TYPO-D-PRESET-CORE_P_BOLD">ИНН</label>
+                                    <label class="TYPO-D-PRESET-CORE_P_BOLD">ИНН / УНП</label>
                                     <p class="T-CONTENT-asterisk T-CONTENT-asterisk_{{ $color }} TYPO-D-PRESET-CORE_P_BOLD">
                                         *</p>
                                 </div>
@@ -118,7 +118,7 @@
                                     color="{{ $color }}"
                                     class="S-NAME_ENTITY-tin_input_error"
                                     name="organization_tin"
-                                    text="Введите корректный<br>ИНН организации"
+                                    text="Введите корректный<br>ИНН / УНП организации"
                                 />
                                 <div class="S-NAME_ENTITY-representative_title S-CONTENT-title">
                                     <label class="TYPO-D-PRESET-CORE_P_BOLD">Представитель</label>
