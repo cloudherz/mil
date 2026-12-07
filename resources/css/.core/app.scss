@@ -20,6 +20,10 @@ html {
 
 
 // GLOBAL SETTINGS OVERRIDE
+* {
+    // TAP HIGHLIGHT
+    -webkit-tap-highlight-color: transparent;
+}
 body {
     // BACKGROUND
     background: $PALETTE-SNOW;

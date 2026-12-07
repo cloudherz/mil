@@ -5038,15 +5038,21 @@
                             // SCALING
                             width: 74dvw;
                             // MARGINS & PADDINGS
-                            margin-bottom: 23dvw;
+                            margin-bottom: 25dvw;
                         }
                         .I-LIST-logo_5 {
                             // SCALING
                             width: 69dvw;
                             // MARGINS & PADDINGS
-                            margin-bottom: 22dvw;
+                            margin-bottom: 24dvw;
                         }
                         .I-LIST-logo_6 {
+                            // SCALING
+                            width: 70dvw;
+                            // MARGINS & PADDINGS
+                            margin-bottom: 25dvw;
+                        }
+                        .I-LIST-logo_7 {
                             // SCALING
                             width: 70dvw;
                         }
@@ -5245,21 +5251,21 @@
                         // CSS-GRID SETUP
                         display: grid;
                         grid-template-columns: 1fr;
-                        grid-template-rows: repeat(3, max-content);
+                        grid-template-rows: repeat(4, max-content);
                         grid-column-gap: 0;
-                        grid-row-gap: 0;
+                        grid-row-gap: $GV-M-SIZES-DEFAULT * 2;
 
                         .S-LEFT-rair {
                             // FLEXBOX
                             display: flex;
                             // CSS-GRID CONFIGURATION
                             grid-area: 1 / 1 / 2 / 2;
-                            // MARGINS & PADDINGS
-                            margin-bottom: $GV-M-SIZES-DEFAULT * 2;
 
                             .L-LEFT-rair {
                                 // FLEXBOX
                                 display: flex;
+                                // SCALING
+                                width: max-content;
 
                                 .I-LEFT-rair {
                                     // FLEXBOX
@@ -5276,10 +5282,12 @@
                             // CSS-GRID CONFIGURATION
                             grid-area: 2 / 1 / 3 / 2;
                             // MARGINS & PADDINGS
+                            margin-bottom: $GV-M-SIZES-SMALL;
                             gap: $LV-M-FOOTER-TEXT_LINKS-GAP;
-                            margin-bottom: $GV-M-SIZES-DEFAULT * 3.3;
 
                             .L-LEFT-links {
+                                // SCALING
+                                width: max-content;
                                 // FONT SETTINGS
                                 text-box: trim-both cap alphabetic;
                                 text-decoration: none;
@@ -5293,13 +5301,72 @@
                             // CSS-GRID CONFIGURATION
                             grid-area: 3 / 1 / 4 / 2;
                             // MARGINS & PADDINGS
+                            margin-bottom: $GV-M-SIZES-SMALL;
                             gap: $LV-M-FOOTER-TEXT_LINKS-GAP;
 
                             .L-LEFT-docs {
+                                // SCALING
+                                width: max-content;
                                 // FONT SETTINGS
                                 text-box: trim-both cap alphabetic;
                                 text-decoration: none;
                                 color: $PALETTE-DARK_BLUE_PALE;
+                            }
+                        }
+                        .S-LEFT-credits {
+                            // CSS-GRID CONFIGURATION
+                            grid-area: 4 / 1 / 5 / 2;
+
+                            .T-LEFT-credits {
+                                // FLEXBOX
+                                display: flex;
+                                flex-direction: column;
+                                // SCALING
+                                width: 100%;
+                                // MARGINS & PADDINGS
+                                gap: $GV-M-SIZES-SMALL * 0.1;
+                                // FONT SETTINGS
+                                text-box: trim-both cap alphabetic;
+                                color: $PALETTE-DARK_BLUE_PALE;
+                                text-decoration: none;
+
+                                .L-LEFT-credits {
+                                    // SCALING
+                                    width: max-content;
+                                    // MARGINS & PADDINGS
+                                    margin-top: $GV-M-SIZES-SMALL * 0.3;
+                                    // FONT SETTINGS
+                                    text-box: trim-both cap alphabetic;
+                                    color: $PALETTE-DARK_BLUE_PALE;
+                                    text-decoration: none;
+                                    // OPACITY
+                                    opacity: 1;
+                                    // TRANSITION
+                                    transition: opacity 0.2s;
+                                    // MARGINS & PADDINGS
+
+                                    &:hover {
+                                        // OPACITY
+                                        opacity: 0.7;
+                                    }
+
+                                    .I-LEFT-credits {
+                                        // SCALING
+                                        width: $GV-M-SIZES-DEFAULT * 0.35;
+                                        // TRANSFORM
+                                        scale: 220%;
+                                        // FILL
+                                        fill: $PALETTE-DARK_BLUE_PALE;
+                                        // MARGINS & PADDINGS
+                                        margin-left: 0.7dvw;
+                                        margin-bottom: 0.1dvw;
+                                    }
+
+                                    .T-LEFT-credits_span {
+                                        // MARGINS & PADDINGS
+                                        margin-left: 1.2dvw;
+                                    }
+                                }
                             }
                         }
                     }
@@ -5371,7 +5438,7 @@
                                     }
                                 }
                             }
-                            .S-RIGHT-credit {
+                            .S-RIGHT-credits {
                                 // FLEXBOX
                                 display: flex;
                                 flex-direction: column;
@@ -5380,7 +5447,7 @@
                                 // MARGINS & PADDINGS
                                 gap: $LV-M-FOOTER-TEXT_LINKS-GAP;
 
-                                .T-RIGHT-credit {
+                                .T-RIGHT-credits {
                                     // FONT SETTINGS
                                     text-align: right;
                                     text-box: trim-both cap alphabetic;

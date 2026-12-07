@@ -772,41 +772,62 @@
                                         <x-blades.jury.card
                                             number="7"
                                             color="blue"
+                                            name="Хребтов Александр Валентинович"
+                                            title='Первый заместитель Генерального секретаря Общественной палаты ЕАЭС'
+                                            portrait="images/people/optimized/khrebtov_aleksandr_valentinovich-portrait-01.webp"
+                                        />
+                                        <x-blades.jury.card
+                                            number="8"
+                                            color="green"
+                                            name="Ерофеев Сергей Валерьевич"
+                                            title='Директор по стратегическому развитию ООО «Российского экспертного бюро», член-корреспондент РАЕН'
+                                            portrait="images/people/optimized/erofeev_sergey_valeryevich-portrait-01.webp"
+                                        />
+                                        <x-blades.jury.card
+                                            number="9"
+                                            color="blue"
+                                            name="Гончарова Екатерина Игоревна"
+                                            title='Продюсер на Калейдоскоп ТВ, основатель медиа агентства'
+                                            portrait="images/people/optimized/goncharova_ekaterina_igorevna-portrait-01.webp"
+                                        />
+                                        <x-blades.jury.card
+                                            number="10"
+                                            color="green"
                                             name="Нестеренко Алексей Дмитриевич"
                                             title='Генеральный директор логистической компании «ВекторФрахт»'
                                             portrait="images/people/optimized/nesterenko_alexey_dmitrievich-portrait-01.webp"
                                         />
                                         <x-blades.jury.card
-                                            number="8"
-                                            color="green"
+                                            number="11"
+                                            color="blue"
                                             name="Замятина Надежда Юрьевна"
                                             title='Профессор Высшей школы урбанистики им. А.А. Высоковского, факультет городского и регионального развития'
                                             portrait="images/people/optimized/zamyatina_nadezhda_yurevna-portrait-01.webp"
                                         />
                                         <x-blades.jury.card
-                                            number="9"
-                                            color="blue"
+                                            number="12"
+                                            color="green"
                                             name="Гусева Ольга Вячеславовна"
                                             title='Девелопер, генеральный директор инвестиционной компании<br>«КЕЙ КАПИТАЛ»'
                                             portrait="images/people/optimized/guseva_olga_vyacheslavovna-portrait-01.webp"
                                         />
                                         <x-blades.jury.card
-                                            number="10"
-                                            color="green"
+                                            number="13"
+                                            color="blue"
                                             name="Нагиева Валентина Викторовна"
                                             title='Генеральный директор «ПетроСервис», исполнительный директор<br>«Доверие потребителя»'
                                             portrait="images/people/optimized/nagieva_valentina_viktorovna-portrait-01.webp"
                                         />
                                         <x-blades.jury.card
-                                            number="11"
-                                            color="blue"
+                                            number="14"
+                                            color="green"
                                             name="Бурда Павел<br>Федорович"
                                             title='Предприниматель, сооснователь проектов «Гениальный ребенок»<br>и «ArtVisionAi»'
                                             portrait="images/people/optimized/burda_pavel_fedorovich-portrait-01.webp"
                                         />
                                         <x-blades.jury.card
-                                            number="12"
-                                            color="green"
+                                            number="15"
+                                            color="blue"
                                             name="Тарасова Елена Александровна"
                                             title='Основатель агентства спецпроектов «Красная площадь» и национальной премии «Лучшие города России»'
                                             portrait="images/people/optimized/tarasova_elena_aleksandrovna-portrait-01.webp"
@@ -879,6 +900,9 @@
                                             <img class="I-LIST-logo I-LIST-logo_1" src="{{ asset('images/partners/optimized/red_square.webp') }}" alt="Красная Площадь Говорит" title="Красная Площадь Говорит"  draggable="false"/>
                                             <img class="I-LIST-logo I-LIST-logo_2" src="{{ asset('images/partners/optimized/kaleidoscope.webp') }}" alt="Калейдоскоп ТВ" title="Калейдоскоп ТВ"  draggable="false"/>
                                             <img class="I-LIST-logo I-LIST-logo_3" src="{{ asset('images/partners/optimized/architect.webp') }}" alt="Агенство Архитектор" title="Агенство Архитектор"  draggable="false"/>
+                                        </div>
+                                        <div class="S-LIST-row S-LIST-row_3">
+                                            <img class="I-LIST-logo I-LIST-logo_1" src="{{ asset('images/partners/optimized/russian_expert_bureau.webp') }}" alt="Российское Экспертное Бюро" title="Российское Экспертное Бюро"  draggable="false"/>
                                         </div>
                                     </div>
                                 </div>
@@ -970,8 +994,18 @@
                                 <a class="L-LINKS-alt" href="{{ asset('docs/public_offer.pdf') }}" target="_blank" rel="noopener noreferrer">Публичная оферта</a>
                                 <a class="L-LINKS-alt" href="{{ asset('docs/regulations.pdf') }}" target="_blank" rel="noopener noreferrer">Положение о премии</a>
                             </div>
-                            <div class="S-LINKS-credit TYPO-D-PRESET-CORE_SMALL">
-                                <p class="T-LINKS-credit">© 2026, Все права защищены</p>
+                            <div class="S-LINKS-credits TYPO-D-PRESET-CORE_SMALL">
+                                <p class="T-LINKS-credits">
+                                    Дизайн и разработка:<br>
+                                    <a class="L-LINKS-credits" href="https://ilyanesterenko.ru/" target="_blank" rel="noopener noreferrer">
+                                        <x-svg.icons.credits.ilyanesterenko
+                                            class="I-LINKS-credits"
+                                            style=""
+                                        />
+                                        ilyanesterenko.ru
+                                    </a>
+                                </p>
+                                <p class="T-LINKS-credits">© 2026, Все права защищены</p>
                             </div>
                         </div>
                     </div>
@@ -1792,41 +1826,62 @@
                                         <x-blades.mobile.jury.card
                                             number="7"
                                             color="blue"
+                                            name="Хребтов Александр Валентинович"
+                                            title='Первый заместитель Генерального<br>секретаря Общественной палаты ЕАЭС'
+                                            portrait="images/people/optimized/khrebtov_aleksandr_valentinovich-portrait-01.webp"
+                                        />
+                                        <x-blades.mobile.jury.card
+                                            number="8"
+                                            color="green"
+                                            name="Ерофеев Сергей Валерьевич"
+                                            title='Директор по стратегическому развитию<br>ООО «Российского экспертного бюро»,<br>член-корреспондент РАЕН'
+                                            portrait="images/people/optimized/erofeev_sergey_valeryevich-portrait-01.webp"
+                                        />
+                                        <x-blades.mobile.jury.card
+                                            number="9"
+                                            color="blue"
+                                            name="Гончарова Екатерина Игоревна"
+                                            title='Продюсер на Калейдоскоп ТВ,<br>основатель медиа агентства'
+                                            portrait="images/people/optimized/goncharova_ekaterina_igorevna-portrait-01.webp"
+                                        />
+                                        <x-blades.mobile.jury.card
+                                            number="10"
+                                            color="green"
                                             name="Нестеренко Алексей Дмитриевич"
                                             title='Генеральный директор логистической<br>компании «ВекторФрахт»'
                                             portrait="images/people/optimized/nesterenko_alexey_dmitrievich-portrait-01.webp"
                                         />
                                         <x-blades.mobile.jury.card
-                                            number="8"
-                                            color="green"
+                                            number="11"
+                                            color="blue"
                                             name="Замятина Надежда Юрьевна"
                                             title='Профессор Высшей школы урбанистики<br>им. А.А. Высоковского, факультет городского<br>и регионального развития'
                                             portrait="images/people/optimized/zamyatina_nadezhda_yurevna-portrait-01.webp"
                                         />
                                         <x-blades.mobile.jury.card
-                                            number="9"
-                                            color="blue"
+                                            number="12"
+                                            color="green"
                                             name="Гусева Ольга Вячеславовна"
                                             title='Девелопер, генеральный директор<br>инвестиционной компании «КЕЙ КАПИТАЛ»'
                                             portrait="images/people/optimized/guseva_olga_vyacheslavovna-portrait-01.webp"
                                         />
                                         <x-blades.mobile.jury.card
-                                            number="10"
-                                            color="green"
+                                            number="13"
+                                            color="blue"
                                             name="Нагиева Валентина Викторовна"
                                             title='Генеральный директор «ПетроСервис»,<br>исполнительный директор<br>«Доверие потребителя»'
                                             portrait="images/people/optimized/nagieva_valentina_viktorovna-portrait-01.webp"
                                         />
                                         <x-blades.mobile.jury.card
-                                            number="11"
-                                            color="blue"
+                                            number="14"
+                                            color="green"
                                             name="Бурда Павел<br>Федорович"
                                             title='Предприниматель, сооснователь<br>проектов «Гениальный ребенок»<br>и «ArtVisionAi»'
                                             portrait="images/people/optimized/burda_pavel_fedorovich-portrait-01.webp"
                                         />
                                         <x-blades.mobile.jury.card
-                                            number="12"
-                                            color="green"
+                                            number="15"
+                                            color="blue"
                                             name="Тарасова Елена Александровна"
                                             title='Основатель агентства спецпроектов «Красная площадь» и национальной премии «Лучшие города России»'
                                             portrait="images/people/optimized/tarasova_elena_aleksandrovna-portrait-01.webp"
@@ -1894,6 +1949,7 @@
                                 <img class="I-LIST-logo I-LIST-logo_4" src="{{ asset('images/partners/optimized/red_square.webp') }}" alt="Красная Площадь Говорит" title="Красная Площадь Говорит"  draggable="false"/>
                                 <img class="I-LIST-logo I-LIST-logo_5" src="{{ asset('images/partners/optimized/kaleidoscope.webp') }}" alt="Калейдоскоп ТВ" title="Калейдоскоп ТВ"  draggable="false"/>
                                 <img class="I-LIST-logo I-LIST-logo_6" src="{{ asset('images/partners/optimized/architect.webp') }}" alt="Агенство Архитектор" title="Агенство Архитектор"  draggable="false"/>
+                                <img class="I-LIST-logo I-LIST-logo_7" src="{{ asset('images/partners/optimized/russian_expert_bureau.webp') }}" alt="Российское Экспертное Бюро" title="Российское Экспертное Бюро"  draggable="false"/>
                             </div>
                         </div>
                     </div>
@@ -1956,6 +2012,18 @@
                                 <a class="L-LEFT-docs" href="{{ asset('docs/public_offer.pdf') }}" target="_blank" rel="noopener noreferrer">Публичная оферта</a>
                                 <a class="L-LEFT-docs" href="{{ asset('docs/regulations.pdf') }}" target="_blank" rel="noopener noreferrer">Положение о премии</a>
                             </div>
+                            <div class="S-LEFT-credits TYPO-M-PRESET-CORE_SMALL">
+                                <p class="T-LEFT-credits">
+                                    Дизайн и разработка:<br>
+                                    <a class="L-LEFT-credits" href="https://ilyanesterenko.ru/" target="_blank" rel="noopener noreferrer">
+                                        <x-svg.icons.credits.ilyanesterenko
+                                            class="I-LEFT-credits"
+                                            style=""
+                                        />
+                                        <span class="T-LEFT-credits_span">ilyanesterenko.ru</span>
+                                    </a>
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1982,8 +2050,8 @@
                                     />
                                 </a>
                             </div>
-                            <div class="S-RIGHT-credit">
-                                <p class="T-RIGHT-credit TYPO-M-PRESET-CORE_SMALL">© Все права защищены</p>
+                            <div class="S-RIGHT-credits">
+                                <p class="T-RIGHT-credits TYPO-M-PRESET-CORE_SMALL">© Все права защищены</p>
                             </div>
                         </div>
                     </div>
