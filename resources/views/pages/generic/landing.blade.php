@@ -530,19 +530,19 @@
                                             number="2"
                                             date="25 Ноября, 2026"
                                             description="Завершение приема заявок. Верификация. Формирование списка номинантов."
-                                            :state="$state('25 November 2026', '25 December 2026')"
+                                            :state="$state('25 November 2026', '29 January 2027')"
                                         />
                                         <x-blades.dates.column
                                             number="3"
-                                            date="25 Декабря, 2026"
+                                            date="29 Января, 2027"
                                             description="Независимая экспертная оценка жюри<br>и выставление баллов<br>по критериям."
-                                            :state="$state('25 December 2026', '15 January 2027')"
+                                            :state="$state('29 January 2027', '15 February 2027')"
                                         />
                                         <x-blades.dates.column
                                             number="4"
-                                            date="15 Января, 2027"
+                                            date="15 Февраля, 2027"
                                             description="Отбор финалистов<br>по каждой номинации. Объявление шорт-листа."
-                                            :state="$state('15 January 2027', '25 March 2027')"
+                                            :state="$state('15 February 2027', '25 March 2027')"
                                         />
                                         <x-blades.dates.column
                                             number="5"
@@ -1575,19 +1575,19 @@
                                             number="2"
                                             date="25 Ноября, 2026"
                                             description="Завершение приема заявок. Верификация. Формирование списка номинантов."
-                                            :state="$state('25 November 2026', '25 December 2026')"
+                                            :state="$state('25 November 2026', '29 January 2027')"
                                         />
                                         <x-blades.mobile.dates.shelf
                                             number="3"
-                                            date="25 Декабря, 2026"
+                                            date="29 Января, 2027"
                                             description="Независимая экспертная оценка жюри и выставление баллов<br>по критериям."
-                                            :state="$state('25 December 2026', '15 January 2027')"
+                                            :state="$state('29 January 2027', '15 February 2027')"
                                         />
                                         <x-blades.mobile.dates.shelf
                                             number="4"
-                                            date="15 Января, 2027"
+                                            date="15 Февраля, 2027"
                                             description="Отбор финалистов по каждой номинации. Объявление<br>шорт-листа."
-                                            :state="$state('15 January 2027', '25 March 2027')"
+                                            :state="$state('15 February 2027', '25 March 2027')"
                                         />
                                         <x-blades.mobile.dates.shelf
                                             number="5"
